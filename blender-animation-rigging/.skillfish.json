@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "blender-animation-rigging",
+  "owner": "ra100",
+  "repo": "blender-claude-plugin",
+  "path": "skills/blender-animation-rigging",
+  "branch": "master",
+  "sha": "3d72d6438c22f9c3279aab1b7e6dadf4c9c2bfc9",
+  "source": "manual"
+}

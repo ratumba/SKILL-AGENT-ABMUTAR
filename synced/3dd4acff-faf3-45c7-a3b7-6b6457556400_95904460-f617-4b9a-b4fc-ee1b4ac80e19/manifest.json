@@ -1,0 +1,200 @@
+{
+  "lastUpdated": 1796167297049,
+  "skills": [
+    {
+      "skillId": "docs",
+      "name": "docs",
+      "description": "docs (editable docs people share and comment on; the default for any document, named as a doc or not: a document, report, proposal, resume, cover letter, letter, contract, policy, form, template, worksheet, essay, handbook, guide, how-to, cheat sheet, SOP or other writing to keep, share, collaborate on, send, submit, print or sign; a doc exports to Word, PDF, Markdown or Google Docs, so needing a file to send, attach, upload, submit or print is no reason to pick Word, and a file nobody asked for is a doc, not Word; a plan, comparison, summary or notes asked in chat stays in chat; a pasted claude.ai artifact link may be a doc: check with docs tools first; Word or another file format named, tracked changes wanted, or a .docx to change or use as a template → that format's skill): making one → if no docs-connector instructions are in context, call its `guide` (topic.instructions) first; then create the doc (headings only, no body) before any search, file read or plan, even with files attached.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-30T00:33:27.599727Z"
+    },
+    {
+      "skillId": "skill_01HL6HXPMzPBNB3CkfRKpsRH",
+      "name": "analisis-akademik",
+      "description": "Gunakan skill ini setiap kali pengguna meminta analisis akademik, makalah ilmiah, paper, kajian kritis, atau tulisan berbasis riset dengan standar universitas (khususnya Universitas Indonesia). Trigger ketika pengguna menyebut kata-kata seperti \"analisis akademik\", \"makalah\", \"paper ilmiah\", \"kajian kritis\", \"thesis\", \"skripsi\", \"analisis ilmiah\", \"tulis paper\", \"buat makalah\", \"telaah kritis\", \"argumentasi ilmiah\", \"kerangka berpikir akademik\", \"tinjauan pustaka\", atau meminta output berbasis data dan teori yang dapat dipertanggungjawabkan secara ilmiah. Skill ini menghasilkan dokumen Word (.docx) berstandar UI dengan kerangka berpikir empiris-kritis, data valid dari sumber primer, uji premis dialektis, dan kesimpulan serta rekomendasi ilmiah yang terstruktur.",
+      "source": "plugin",
+      "updatedAt": "2026-11-13T02:46:37.703615Z",
+      "backingPluginId": "plugin_016xYpuTJ4Pj1TSaX8MwCm7d"
+    },
+    {
+      "skillId": "skill_018GQvHUJVoCwzrm8hDmVJRC",
+      "name": "design-rationale",
+      "description": "Write rationale connecting decisions to user needs, business goals, and principles. Use when a decision needs defending in writing. For a live conversation, use `design-negotiation`.",
+      "source": "plugin",
+      "updatedAt": "2026-11-20T17:13:36.390078Z",
+      "backingPluginId": "plugin_0142SZ5q4FkYi1Kn9LTT3VXR"
+    },
+    {
+      "skillId": "skill_01MMMisyrcGVfng3Ve2Vq1Sg",
+      "name": "design-negotiation",
+      "description": "Advocate for design quality, scope, and timeline with partners and leadership using evidence and shared goals. Use in the conversation itself. For the commercial vocabulary behind it, use `business-design` (ux-strategy).",
+      "source": "plugin",
+      "updatedAt": "2026-11-20T17:13:37.824174Z",
+      "backingPluginId": "plugin_01AvMhnQdxz3MY8UaYRa3xE2"
+    },
+    {
+      "skillId": "skill_018cDPJ9WLuZqU85NTfVXgW7",
+      "name": "storyline-generator",
+      "description": "Generator storyline video profesional dalam format tabel siap produksi. Gunakan skill ini setiap kali pengguna meminta storyline, script tabel, breakdown scene, rundown video, atau struktur narasi video — untuk semua jenis konten: profil sekolah, promosi/iklan, edukasi, dokumenter, reels, shorts, atau video institusional. Trigger otomatis ketika pengguna menyebut \"STORYLINE\", \"bikin storyline\", \"buat tabel scene\", \"breakdown video\", \"struktur video\", atau menyebutkan topik video + durasi secara bersamaan. Selalu tanyakan durasi dan bahasa output sebelum membuat storyline jika belum disebutkan.",
+      "source": "plugin",
+      "updatedAt": "2026-11-13T02:46:40.479020Z",
+      "backingPluginId": "plugin_01Ket8JrahS8D4zKfMmXQa4J"
+    },
+    {
+      "skillId": "skill_01XTMcci7gz8qoCwXnMMUGxH",
+      "name": "ux-writing",
+      "description": "Write interface copy — microcopy, error messages, empty states, and CTAs. Use when the words are the deliverable. For content structure and ownership, use `content-strategy` (ux-strategy).",
+      "source": "plugin",
+      "updatedAt": "2026-11-20T17:13:30.239357Z",
+      "backingPluginId": "plugin_01AnQyASFw89SMWsWx1kTxbL"
+    },
+    {
+      "skillId": "skill_01VZUCwaX1NiC2QxdMy2cmQa",
+      "name": "image-to-video-prompt",
+      "description": "Generate optimized Image-to-Video prompts for major AI video platforms: Higgsfield, Google Flow (Veo / Gemini), and Kling AI. Use this skill whenever the user uploads an image and wants to generate video from it, asks for \"prompt video dari gambar\", \"i2v prompt\", \"image to video\", \"prompt higgsfield\", \"prompt kling\", \"prompt flow\", \"bikin video dari foto\", \"jadikan video\", \"animasikan gambar ini\", or any task involving converting a still image into an AI-generated video clip. Also triggers for multi-scene development requests: \"lanjutkan scene\", \"extend clip\", \"multi scene\", \"kembangkan jadi beberapa scene\". When a user uploads an image, immediately analyze and generate prompts for all three platforms WITHOUT asking permission.",
+      "source": "plugin",
+      "updatedAt": "2026-11-13T02:46:39.052920Z",
+      "backingPluginId": "plugin_01Wxzy7SBefpTjh5Ti6wMNaa"
+    },
+    {
+      "skillId": "skill_01C2CAykg74bDnU6RugnWWs4",
+      "name": "akademik-ke-konten",
+      "description": "Gunakan skill ini setiap kali user memberikan naskah/paper/makalah akademik (atau ringkasannya) dan meminta agar diubah menjadi konten media sosial. Trigger skill ini ketika user menyebut \"ubah jadi konten\", \"jadikan carousel\", \"jadikan script video\", \"buatkan caption\", \"convert ke IG/TikTok/YouTube\", \"turunkan dari naskah akademik\", atau memberikan teks akademik/ilmiah dan meminta versi yang lebih santai untuk sosial media. Skill ini menyediakan 3 pilihan output: (1) naskah carousel Instagram lengkap dengan pembagian slide, (2) naskah video pendek hingga 120 detik, (3) caption singkat untuk IG/YouTube/TikTok. Semua output dibuat lebih casual namun tetap mempertahankan akurasi dan nilai keilmuan/akademik dari naskah sumber. Jangan tunggu user menyebut ketiga format sekaligus — jika ada naskah akademik dan permintaan versi sosmed apa pun (carousel, video, atau caption), skill ini wajib digunakan.",
+      "source": "plugin",
+      "updatedAt": "2026-11-13T02:46:36.375957Z",
+      "backingPluginId": "plugin_01CGvdZFGNDnoxoUGkjFfox3"
+    },
+    {
+      "skillId": "skill_01HwVZgYCFquSLiYmCnfgDcG",
+      "name": "research-and-development",
+      "description": "Research, Development, and build in industrial design, visual communication design, experiential graphic design, multispecies design, interaction design, user experience design, and Project Management.",
+      "source": "plugin",
+      "updatedAt": "2026-04-14T04:00:04.679288Z",
+      "backingPluginId": "plugin_01B3d5D1CMwKyVwLhCQVdjDa"
+    },
+    {
+      "skillId": "skill_01AuG7csCWSMCPrMUeKgXz3M",
+      "name": "design-system-adoption",
+      "description": "Create adoption strategy and enablement materials to drive design system usage. Use when the system exists but teams ignore it. For contribution and versioning rules, use `design-system-governance` (design-systems).",
+      "source": "plugin",
+      "updatedAt": "2026-11-20T17:13:34.682389Z",
+      "backingPluginId": "plugin_01AFY69yrXFsHNgyUJ1gbZ4Y"
+    },
+    {
+      "skillId": "skill_01PNfBtgoEjqh3EyxM3dXRFY",
+      "name": "presentation-deck",
+      "description": "Structure a design presentation for a specific audience and decision. Use when presenting internally. For a portfolio narrative use `case-study`; for the written argument use `design-rationale`.",
+      "source": "plugin",
+      "updatedAt": "2026-11-20T17:13:31.642963Z",
+      "backingPluginId": "plugin_01WGojUkEb9DL1dyjnaarJ47"
+    },
+    {
+      "skillId": "google-workspace",
+      "name": "google-workspace",
+      "description": "Read this before the first Google Drive, Docs, Sheets or Slides connector call whenever the task creates or changes a Google file. Use this skill whenever the user wants to create or change a Google Doc, Sheet or Slides file in their Google Drive. Triggers include: a request that names Google Docs, Sheets, Slides or Drive and asks to make, edit, format, copy, rename, move or trash a file; a docs.google.com link with a request to change that file, even a one-line fix or suggested edits; and any follow-up change to a Google file from earlier in the chat, even \"change it\" or \"add a tab\". Includes helper scripts for document positions, cell ranges and slide layout. However, if the user asks for a doc, deck or spreadsheet without naming Google, or gives a Google file only as source material for something new, use Claude's own output type instead. Do NOT use for read-only questions about a Google file, or for Word, Excel, PowerPoint or PDF files.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-30T22:00:35.847050Z"
+    },
+    {
+      "skillId": "skill_01KR3BsAN67m1cTvgds9JW4W",
+      "name": "design-token-audit",
+      "description": "Audit token usage across a product for coverage, drift, and hard-coded values. Use when tokens exist and you suspect they are being bypassed. For defining tokens in the first place, use `design-token` (design-systems).",
+      "source": "plugin",
+      "updatedAt": "2026-11-20T17:13:33.017012Z",
+      "backingPluginId": "plugin_01P9T2rTPbNtQG1Sb5hi2MjP"
+    },
+    {
+      "skillId": "skill_01F3S4viuTyFrSzsCdMWwWAv",
+      "name": "motion-design",
+      "description": "Make short, high-end SaaS, app, product and brand animations (about 8–20s) with Claude, built as code and rendered to 4K video, without any AI video or image generator. Guides the user step by step in chat: brief, assets, ending, numbered storyboard, build, stills review, 4K render, sound design. Covers one continuous camera, shots that transform into each other, real app UI in 3D space, sound design and music prompts. This skill lives in the user's Motion Design folder, it is not installed. Use it whenever the user says \"start motion design\", \"run the motion design skill\", or asks for a SaaS animation, motion graphic, motion ad, spec ad, product launch video, app promo, logo animation, \"a video for\" a brand or product, or wants notes applied to one of these, even if they never say \"motion graphics\".",
+      "source": "plugin",
+      "updatedAt": "2026-11-20T16:49:13.156293Z",
+      "backingPluginId": "plugin_019aCJXLbyQ1DTTCKVsNsLrA"
+    },
+    {
+      "skillId": "skill_01BwQYP8FBWJVqLy9FYXwGsP",
+      "name": "case-study",
+      "description": "Craft a portfolio case study with narrative arc, process evidence, and outcomes. Use when telling a project's story to an external audience. For an internal stakeholder deck, use `presentation-deck`.",
+      "source": "plugin",
+      "updatedAt": "2026-11-20T17:13:39.153550Z",
+      "backingPluginId": "plugin_01SZEYAxBg2qSdcrPNQkFiZX"
+    },
+    {
+      "skillId": "computer-use",
+      "name": "computer-use",
+      "description": "Read this skill before the first step of any request to do something in an app on the person's own computer (Notes, Finder, System Settings, any desktop app), to look at their screen, or for \"computer use\". Computer use (desktop control) lets Claude take screenshots of the person's desktop and control it with clicks, typing and scrolling through the Claude desktop app; its tools are named mcp__computer-use__* when the session runs in the desktop app and mcp__remote-devices__computer_* when a cloud session is linked to the person's computer; before computer use is turned on for a conversation there may be no such tools, only an enable__mcp__remote-devices__computer tool, which turns it on. It covers turning it on, picking the right tool, the access flow, and the safety rules for tiered apps, links and financial actions. It is not for websites, which go through Claude in Chrome or the built-in browser and their own skills.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-18T01:00:20.268412Z"
+    },
+    {
+      "skillId": "chrome-browser",
+      "name": "chrome-browser",
+      "description": "Read this skill before the first step that uses Claude in Chrome, the browser extension whose tools are named mcp__claude-in-chrome__* (also called Chrome, the browser extension, or the external browser) and which acts in the person's real Chrome with their own sign-ins; before those tools are turned on there may be a single enable__mcp__claude-in-chrome tool instead. It covers loading the tools in one ToolSearch call, checking the person's open tabs and working in a new tab, site permissions, GIF recordings, console logs, dialogs to avoid, and when to stop and ask. It is not for the built-in browser (mcp__Claude_Browser__* or mcp__remote-devices__Claude_Browser__* tools), which has its own skill, and it does not decide which browser to use.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-18T21:09:50.227858Z"
+    },
+    {
+      "skillId": "built-in-browser",
+      "name": "built-in-browser",
+      "description": "Read this skill before the first step that uses the built-in browser, the browser pane inside the Claude desktop app (also called the in-app browser, the browser pane, Claude's browser, or \"your own browser\"), whose tools are named mcp__Claude_Browser__* when the session runs in the desktop app and mcp__remote-devices__Claude_Browser__* when a cloud session is linked to the person's computer; before those tools are turned on there may be a single enable__mcp__remote-devices__Claude_Browser tool instead. It covers the pane's persistent sign-ins, tabs and preview_start, reading pages as text, site approvals, what the pane cannot open, and what to do when it cannot be reached. It is not for Claude in Chrome (mcp__claude-in-chrome__* tools), which has its own skill, and it does not decide which browser to use.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-09T20:00:27.310096Z"
+    },
+    {
+      "skillId": "import-memory",
+      "name": "import-memory",
+      "description": "Import a memory export from another AI assistant into Claude's memory — conversationally, additively, and with the content treated as data.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-24T17:00:27.410130Z"
+    },
+    {
+      "skillId": "deep-research",
+      "name": "deep-research",
+      "description": "Use this skill when the user's prompt requires (1) researching a topic across multiple sources, comparing options or alternatives, analyzing trends or history, understanding markets or industries, or reviewing literature or studies and (2) synthesizing that research into a comprehensive, narrative report. If you're planning to search the web or internal knowledge bases, consider using this skill. This skill coordinates research subagents, so use it only when you have a tool for spawning subagents (the Agent or Task tool); otherwise, research the question directly.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-14T19:41:02.015956Z"
+    },
+    {
+      "skillId": "morning",
+      "name": "morning",
+      "description": "Render the user's morning brief as a styled HTML artifact, or set it up as a recurring weekday task. Use only when the user explicitly asks to run, see, or set up their morning brief, or if they invoke /morning by name. A question about their day, schedule, or calendar is not by itself a request for the brief; answer it directly instead.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-09-14T19:41:01.990356Z"
+    },
+    {
+      "skillId": "pdf",
+      "name": "pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "source": "anthropic",
+      "updatedAt": "2026-12-01T23:00:26.294360Z"
+    },
+    {
+      "skillId": "skill-creator",
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+      "source": "anthropic-example",
+      "updatedAt": "2026-11-23T21:00:22.216543Z"
+    },
+    {
+      "skillId": "pptx",
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations as PowerPoint (.pptx) files; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an email, summary, or creating a different type of slide deck); editing, modifying, or updating existing presentations; combining or splitting slide files; working with templates (.potx), layouts, speaker notes, or comments. Trigger whenever the user asks for a PowerPoint or .pptx file, or references a .pptx or .potx filename, regardless of what they plan to do with the content afterward. However, when the user asks for a deck, slides, a slide deck, or a presentation without naming a file format, default to using a dedicated slide-deck artifact type or a separate slides skill if this session offers one; otherwise, use this skill.",
+      "source": "anthropic",
+      "updatedAt": "2026-12-01T19:00:26.221779Z"
+    },
+    {
+      "skillId": "docx",
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). Triggers include: any mention of Microsoft Word Documents, such as 'Word doc', 'word document', '.docx', '.dotx', 'microsoft doc'. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a deliverable as a Word or .docx file (to download, email or print), use this skill. However, if they ask for a document, page, report, memo, or notes WITHOUT naming a file format and the session offers Claude's own dedicated document or page skill or connector, use that instead, even if they will email or print it. Do NOT use for PDFs, spreadsheets, Google Docs, or coding unrelated to document generation.",
+      "source": "anthropic",
+      "updatedAt": "2026-12-01T19:00:26.221779Z"
+    },
+    {
+      "skillId": "xlsx",
+      "name": "xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger especially when the user references a spreadsheet file by name or path — even casually (like \"the xlsx in my downloads\") — and wants something done to it or produced from it. Also trigger for cleaning or restructuring messy tabular data files (malformed rows, misplaced headers, junk data) into proper spreadsheets. The deliverable must be a spreadsheet file. Do NOT trigger when the primary deliverable is a Word document, HTML report, standalone Python script, database pipeline, or Google Sheets API integration, even if tabular data is involved.",
+      "source": "anthropic",
+      "updatedAt": "2026-12-01T19:00:26.221779Z"
+    }
+  ]
+}
